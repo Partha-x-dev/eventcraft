@@ -1,0 +1,6 @@
+{
+  "name": "EventCraft",
+  "description": "Event Management and Registration Platform for organizations to design landing pages, customize registration forms, manage free ticket capacity, and track attendees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
